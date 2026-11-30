@@ -33,14 +33,3 @@
 :open_file_folder: `Auxiliar Administrativo e Professor Substituto na E.M.E.F José Bezerra Filho (Janeiro de 2025 - Atualmente)`
 
 >*Auxilio nas atividades administrativas da instituição, mas tenho como principal função a substituição de professores quando precisam se ausentar, para que os alunos não fiquem sem o conteudo de determinada materia.*
-
-## OBJETIVOS :dart:
-
-:pushpin: Concluir o ensino superior e iniciar um mestrado na área de t.i.c ou da educação.
-
-:pushpin: Aperfeiçõar meus conhecimentos em desenvolvimento web.
-
-:pushpin: Iniciar mais uma graduação na área de t.i.c
-
-:pushpin: Ser professor de uma instituição de ensino superior
-
