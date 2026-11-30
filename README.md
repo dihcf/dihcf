@@ -30,6 +30,6 @@
 
 >*Lecionei por um ano como professor da materia de tecnologias da informação e comunicação nas turmas de 8º ano e 9º ano.*
 
-:open_file_folder: `Auxiliar Administrativo e Professor Substituto na E.M.E.F José Bezerra Filho (Janeiro de 2025 - Atualmente)`
+:open_file_folder: `Auxiliar Administrativo e Professor Substituto na E.M.E.F José Bezerra Filho (Janeiro de 2025 - Dezembro de 2025)`
 
 >*Auxilio nas atividades administrativas da instituição, mas tenho como principal função a substituição de professores quando precisam se ausentar, para que os alunos não fiquem sem o conteudo de determinada materia.*
